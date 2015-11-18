@@ -1,3 +1,13 @@
-Group 5:git@github.com:kwangkuku/groupSE.git
-Group 6:git@github.com:mbxahaa/GroupBeautiful.git
-Group 7:git@github.com:krupisit/home.git
+
+ ******commit******
+
+**5**
+git-commit
+ปิดกล่อง โดยใช้คำสั่ง git commit -m(ห้ามลืม) "บอกว่าทำอะไรับ file ไปแล้วบ้าง"
+
+**6**
+การเอาไฟล์ไปเก็บในกล่อง เช่น
+git commit -m "CREATED new file name hello.txt"
+
+**7**
+git commit  เป็นคำสั่งสำหรับ package file เพื่อบอกว่าแต่ละไฟล์ได้มีการทำงานอะไรเกิดขึ้นบ้าง ในไฟล์ที่เราต้องการ
